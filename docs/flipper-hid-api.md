@@ -1,6 +1,6 @@
 # Flipper Zero — HID API Reference (Dual Transport)
 
-> By Kasen Sansonetti & the Wetware Labs team. WetwareOfficial.com
+> By Kasen Sansonetti & the Wetware Labs team. wetwarelabs.io
 >
 > Sources:
 > - https://docs.flipper.net/zero/apps/controllers
