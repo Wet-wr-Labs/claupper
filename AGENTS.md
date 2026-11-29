@@ -1,6 +1,6 @@
 # Claupper — Flipper Zero FAP
 
-*By Kasen Sansonetti & the Wetware Labs team. [WetwareOfficial.com](https://WetwareOfficial.com)*
+*By Kasen Sansonetti & the Wetware Labs team. [wetwarelabs.io](https://wetwarelabs.io)*
 
 ## Identity
 

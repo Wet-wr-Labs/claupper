@@ -1,6 +1,6 @@
 # Claupper — Project Context
 
-*By Kasen Sansonetti & the Wetware Labs team. WetwareOfficial.com*
+*By Kasen Sansonetti & the Wetware Labs team. wetwarelabs.io*
 
 ## What This Is
 

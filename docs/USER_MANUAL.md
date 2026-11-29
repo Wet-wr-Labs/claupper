@@ -1,6 +1,6 @@
 # Claude Remote — User Manual
 
-*By Kasen Sansonetti & the Wetware Labs team. [WetwareOfficial.com](https://WetwareOfficial.com)*
+*By Kasen Sansonetti & the Wetware Labs team. [wetwarelabs.io](https://wetwarelabs.io)*
 
 ## What Is This?
 
@@ -454,4 +454,4 @@ These were explicitly excluded from v1 and remain unbuilt:
 
 ---
 
-*Claude Remote is by Kasen Sansonetti & the Wetware Labs team. [WetwareOfficial.com](https://WetwareOfficial.com)*
+*Claude Remote is by Kasen Sansonetti & the Wetware Labs team. [wetwarelabs.io](https://wetwarelabs.io)*

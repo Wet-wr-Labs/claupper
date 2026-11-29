@@ -2,7 +2,7 @@
 
 A one-handed Flipper Zero remote for [Claude Code](https://claude.ai/code) and AI coding agents. Five buttons. No keyboard required.
 
-Built by [Kasen Sansonetti](https://github.com/w3t-wr3) & [Wetware Labs](https://WetwareOfficial.com).
+Built by [Kasen Sansonetti](https://github.com/w3t-wr3) & [Wetware Labs](https://wetwarelabs.io).
 
 **Fully dogfooded** — this entire app was built using the remote itself, controlling Claude Code from a Flipper Zero. In the spirit of Claude Code shipping as a CLI tool built with Claude, Agentic Remote was built with Agentic Remote.
 
@@ -225,6 +225,7 @@ See [`skill/claupper/SKILL.md`](skill/claupper/SKILL.md) for the full spec.
 
 ## Links
 
-- [Wetware Labs](https://WetwareOfficial.com)
+- [Wetware Labs](https://wetwarelabs.io)
+- [Claude Code User Manual, online](https://wetwarelabs.io/learn/claude/code/2027)
 - [Claude Code](https://claude.ai/code)
 - [Momentum Firmware](https://momentum-fw.dev)
